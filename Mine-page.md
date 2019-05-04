@@ -8,7 +8,7 @@ Welcome to the PyOSU wiki!
 Import:
 `import pyosu`
 
-**Module list:**
+**Feature list:**
 
 * user
 * user_best
