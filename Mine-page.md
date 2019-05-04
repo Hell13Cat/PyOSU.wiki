@@ -2,7 +2,7 @@ Welcome to the PyOSU wiki!
 
 [[how install?|install]]
 
-[[Find Bug?|https://github.com/Hell13Cat/PyOSU/issues]]
+[[Found Bug or ask questions?|https://github.com/Hell13Cat/PyOSU/issues]]
 
 
 Import:
