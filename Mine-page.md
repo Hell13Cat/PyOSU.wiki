@@ -1,6 +1,6 @@
 Welcome to the PyOSU wiki!
 
-[[install|how install?]]
+[[how install?|install]]
 
 Import:
 `import pyosu`
@@ -16,4 +16,4 @@ Import:
 * replay(coming coon...)
 * construct
 
-[[use|how use?]]
+[[how use?|use]]
