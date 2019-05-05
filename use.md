@@ -12,9 +12,9 @@ user = get_user in API
 
 Example:
 
-`osu = pyosu.main("YOU_TOKEN")
+`osu = pyosu.main("YOU_TOKEN")`
 
-osu.user("Hell13Cat", 2, "pp_rank")`
+`osu.user("Hell13Cat", 2, "pp_rank")`
 
 Hell13Cat - username
 
@@ -28,9 +28,9 @@ user_best = get_user_best in API
 
 Example:
 
-`osu = pyosu.main("YOU_TOKEN")
+`osu = pyosu.main("YOU_TOKEN")`
 
-osu.user_best("Hell13Cat", 2, "score")`
+`osu.user_best("Hell13Cat", 2, "score")`
 
 Hell13Cat - username
 
@@ -44,9 +44,9 @@ user_recent = get_user_recent in API
 
 Example:
 
-`osu = pyosu.main("YOU_TOKEN")
+`osu = pyosu.main("YOU_TOKEN")`
 
-osu.user_recent("Hell13Cat", 2, "countmiss")`
+`osu.user_recent("Hell13Cat", 2, "countmiss")`
 
 Hell13Cat - username
 
@@ -60,9 +60,9 @@ scores = get_scores in API
 
 Example:
 
-`osu = pyosu.main("YOU_TOKEN")
+`osu = pyosu.main("YOU_TOKEN")`
 
-osu.scores("Hell13Cat", "233423", "2", "date")`
+`osu.scores("Hell13Cat", "233423", "2", "date")`
 
 Hell13Cat - username
 
@@ -72,19 +72,32 @@ Hell13Cat - username
 
 date - Get only one data type (optional)
 
-# user_best
+# match
 
-user_best = get_user_best in API
+match = get_match in API
 
 Example:
 
-`osu = pyosu.main("YOU_TOKEN")
+`osu = pyosu.main("YOU_TOKEN")`
 
-osu.user("Hell13Cat", 2, "pp_rank")`
+`osu.match("9865")`
 
-Hell13Cat - username
+9865 - id match
 
-2 - mode(in integer)
+# beatmaps
 
-"pp_rank" - Get only one data type (optional)
+beatmaps = get_beatmaps in API
 
+Example:
+
+`osu = pyosu.main("YOU_TOKEN")`
+
+`osu.beatmaps("58586448", limit="565", mode="2", user="scs")`
+
+58586448 - id beatmap
+
+565 - limit of results (optional)
+
+2 - mode beatmap (optional)
+
+scs - Creator username (optional)
