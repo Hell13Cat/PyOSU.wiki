@@ -20,7 +20,7 @@ Hell13Cat - username
 
 2 - mode(in integer)
 
-"pp_rank" - Get only one data type (optional)
+pp_rank - Get only one data type (optional)
 
 # user_best
 
@@ -30,45 +30,47 @@ Example:
 
 `osu = pyosu.main("YOU_TOKEN")
 
-osu.user("Hell13Cat", 2, "pp_rank")`
+osu.user_best("Hell13Cat", 2, "score")`
 
 Hell13Cat - username
 
 2 - mode(in integer)
 
-"pp_rank" - Get only one data type (optional)
+score - Get only one data type (optional)
 
-# user_best
+# user_recent
 
-user_best = get_user_best in API
+user_recent = get_user_recent in API
 
 Example:
 
 `osu = pyosu.main("YOU_TOKEN")
 
-osu.user("Hell13Cat", 2, "pp_rank")`
+osu.user_recent("Hell13Cat", 2, "countmiss")`
 
 Hell13Cat - username
 
 2 - mode(in integer)
 
-"pp_rank" - Get only one data type (optional)
+countmiss - Get only one data type (optional)
 
-# user_best
+# scores
 
-user_best = get_user_best in API
+scores = get_scores in API
 
 Example:
 
 `osu = pyosu.main("YOU_TOKEN")
 
-osu.user("Hell13Cat", 2, "pp_rank")`
+osu.scores("Hell13Cat", "233423", "2", "date")`
 
 Hell13Cat - username
 
+233423 - id map
+
 2 - mode(in integer)
 
-"pp_rank" - Get only one data type (optional)
+date - Get only one data type (optional)
 
 # user_best
 
