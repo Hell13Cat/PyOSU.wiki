@@ -101,3 +101,15 @@ Example:
 2 - mode beatmap (optional)
 
 scs - Creator username (optional)
+
+# construct
+
+construct - сreate your request
+
+Example:
+
+`osu = pyosu.main("YOU_TOKEN")`
+
+`osu.construct("get_user", {"u":"Hell13Cat","m":"2"})`
+
+This example is equivalent to a query: https://osu.ppy.sh/api/get_user?k=YOU_TOKEN&u=Hell13Cat&m=2
