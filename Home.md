@@ -4,10 +4,6 @@ Welcome to the PyOSU wiki!
 
 [[Found Bug or ask questions?|https://github.com/Hell13Cat/PyOSU/issues]]
 
-
-Import:
-`import pyosu`
-
 **Feature list:**
 
 * user
